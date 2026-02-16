@@ -1,0 +1,41 @@
+body {
+    background-color: #F9E6E6; /* Light Red Background */
+    color: #333;
+    font-family: 'Georgia', serif;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px;
+}
+
+#main-title {
+    color: #8b0000; /* Deep Red Title */
+    text-align: center;
+    font-size: 3rem;
+    text-transform: uppercase;
+    border-bottom: 2px solid #8b0000;
+}
+
+.album-art {
+    display: block;
+    margin: 20px auto;
+    width: 300px;
+    border: 5px solid white; /* Makes it look like a physical photo */
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease;
+}
+
+.album-art:hover {
+    transform: scale(1.05) rotate(2deg); /* Added a little tilt on hover! */
+}
+
+.btn {
+    display: block;
+    width: 200px;
+    margin: 20px auto;
+    background-color: #8b0000;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    text-decoration: none;
+    border-radius: 30px;
+}
